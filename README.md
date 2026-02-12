@@ -250,7 +250,7 @@ npm run preview   # 빌드 결과 미리보기
 
 <div align="center">
 
-**Blaybus Team** - 해커톤 프로젝트
+**런타임** - 설스터디
 
 </div>
 
@@ -260,6 +260,6 @@ npm run preview   # 빌드 결과 미리보기
 
 <div align="center">
 
-Made with ❤️ by **Team Blaybus**
+Made with ❤️ by **런타임**
 
 </div>
